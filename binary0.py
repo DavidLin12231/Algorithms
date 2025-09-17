@@ -9,7 +9,8 @@
 
 from random import randint as rint
 
-s = 1000000000
+pow = 2
+s = 10**pow
 x = rint(1,s)
 lo = 1
 hi = s
